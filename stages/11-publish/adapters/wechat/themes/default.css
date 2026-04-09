@@ -1,0 +1,223 @@
+/* =========================================
+ * Nice - 知乎高赞风 · 公众号稳定终版
+ * 无 !important
+ * 引用 / 代码块 已修复
+ * ========================================= */
+
+
+/* =========================
+   全局
+========================= */
+#nice {
+  line-height: 1.75;
+  color: #262626;
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    "SF Pro Text",
+    "PingFang SC",
+    "Helvetica Neue",
+    Arial,
+    "Microsoft YaHei",
+    sans-serif;
+
+  letter-spacing: 0;
+  word-spacing: normal;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding:0px;
+}
+
+
+/* =========================
+   正文
+========================= */
+#nice p {
+  margin: 10px 0;
+  font-size: 15px;
+  line-height: 1.9;
+  letter-spacing: 0.2px;
+  text-align: left;
+  color: #262626;
+}
+
+
+/* =========================
+   标题
+========================= */
+#nice h1 {
+  font-size: 26px;
+  font-weight: bold;
+  color: #1d39c4;
+  text-align: center;
+  padding: 12px 0 8px;
+  border-bottom: 2px solid #1d39c4;
+  margin-bottom: 16px;
+}
+
+#nice h2 {
+  margin: 20px 0 0 0;
+  color: #1d39c4;
+}
+
+#nice h2 .content {
+  font-size: 18px;
+  font-weight: bold;
+  display: inline;
+  color: #1d39c4;
+}
+
+/* 左侧蓝条 */
+#nice h2 .content::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 24px;
+  background: #1d39c4;
+  margin-right: 10px;
+  vertical-align: -4px;
+  border-radius: 3px;
+}
+
+#nice h3 {
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  color: #262626;
+}
+
+#nice h3 .content {
+  border-bottom: 2px solid #2f54eb;
+}
+
+
+/* =========================
+   列表
+========================= */
+#nice ul,
+#nice ol {
+  font-size: 15px;
+  color: #262626;
+}
+
+#nice li section {
+  font-size: 14px;
+  letter-spacing: 0.2px;
+}
+
+
+/* =========================
+   引用（公众号稳定版）
+========================= */
+#nice blockquote {
+  margin: 16px 0;
+  padding: 12px 16px;
+  border: 1px solid #2f54eb;
+  background: #f0f5ff;
+  border-radius: 8px;
+
+  text-align: left;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+
+#nice blockquote::before,
+#nice blockquote::after {
+  content: none;
+}
+
+#nice blockquote p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #262626;
+  text-align: left;
+}
+
+#nice blockquote p + p {
+  margin-top: 8px;
+}
+
+/* 第一段前加小引号 */
+#nice blockquote p:first-child::before {
+  content: '"';
+  font-size: 28px;
+  color: #2f54eb;
+  margin-right: 6px;
+}
+
+
+/* =========================
+   链接
+========================= */
+#nice a {
+  color: #10239e;
+  border-bottom: 1px solid #10239e;
+}
+
+
+/* =========================
+   分割线
+========================= */
+#nice hr {
+  height: 1px;
+  border: none;
+  border-top: 2px solid #adc6ff;
+}
+
+
+/* =========================
+   图片
+========================= */
+#nice img {
+  border-radius: 6px;
+  display: block;
+  margin: 20px auto;
+  max-width: 100%;
+}
+
+
+/* =========================
+   行内代码
+========================= */
+#nice p code,
+#nice li code {
+  background: #edf2ff;
+  color: #10239e;
+  padding: 0 4px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+
+/* =========================
+   strong 强调
+========================= */
+#nice strong {
+  color: #10239e;
+  font-weight: 800;
+  border-bottom: 2px solid rgba(16, 35, 158, 0.28);
+}
+
+
+/* =========================
+   em 斜体改样式
+========================= */
+#nice em {
+  font-style: normal;
+  color: #10239e;
+  font-weight: 500;
+}
+
+#nice em::before { content: '「'; }
+#nice em::after  { content: '」'; }
+
+/* 防止影响代码 */
+#nice pre em,
+#nice pre strong,
+#nice code em,
+#nice code strong {
+  color: inherit;
+  font-weight: inherit;
+  border-bottom: none;
+}
